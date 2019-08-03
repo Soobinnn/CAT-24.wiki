@@ -1,7 +1,6 @@
 
 ## 카테고리 API
-카테고리(Categories)는 상품을 분류할 수 있는 목록임.
-상품을 하나 이상의 카테고리에 진열해야 판매 가능함.
+#### 카테고리(Categories)는 상품을 분류할 수 있는 목록임. 상품을 하나 이상의 카테고리에 진열해야 판매 가능함.
 
 ## Categories Properties
 Attribute | Description
