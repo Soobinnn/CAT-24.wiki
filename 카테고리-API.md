@@ -119,7 +119,7 @@ update_date | 수정일
 ```
 ## - 카테고리 등록
 ### Definition
-``` POST/api/v1/admin/categories/```
+``` POST /api/v1/admin/categories/```
 ### - Request Example
 ``` 
 	curl -X ' POST' /api/v1/admin/categories/
@@ -145,7 +145,7 @@ update_date | 수정일
 ```
 ## - 해당 카테고리 삭제
 ### Definition
-``` DELETE/api/v1/admin/categories/{category_no} ``` 
+``` DELETE /api/v1/admin/categories/{category_no} ``` 
 ### - Request Example
 ``` 
 	curl -X ' DELETE' /api/v1/admin/categories/1
@@ -162,7 +162,7 @@ update_date | 수정일
 ```
 ## - 해당 카테고리 수정
 ### Definition
-``` PUT/api/v1/admin/categories/{category_no} ``` 
+``` PUT /api/v1/admin/categories/{category_no} ``` 
 ### - Request Example
 ``` 
 	curl -X ' PUT' /api/v1/admin/categories/1
