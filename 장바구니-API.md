@@ -19,7 +19,9 @@ product_no | 상품분류
 
 ## - 장바구니 생성
 ### Definition
-``` POST /api/v1/cart/ ```
+``` 
+POST /api/v1/cart/
+ ```
 
 ### - Request Example
 ``` 
@@ -43,21 +45,24 @@ product_no | 상품분류
         "data" : "success"
 }
 ```
-```
 
 ## - 해당 장바구니 조회
 ### Definition
-``` GET /api/v1/cart/{id} ```
-### - Request Example
 ``` 
+GET /api/v1/cart/{id} 
+```
+
+### - Request Example
+```
 	curl -X 'GET' /api/v1/cart/isb9082
              -H 'content-type: application/json' \
              -H 'X-Api-Version: {version}'
 
 ```
+
 ### - Response Example
-```  
-{
+```
+  {
     "data": [ {
     "cart_no" : 1,
     "amount" : 10,
@@ -93,4 +98,5 @@ product_no | 상품분류
   },
   ... ]
 }
+
 ```
