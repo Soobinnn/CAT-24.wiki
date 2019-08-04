@@ -146,7 +146,7 @@ update_date | 수정일
 ``` DELETE /api/v1/users/{id} ``` 
 ### - Request Example
 ``` 
-	curl -X ' DELETE' /api/v1/admin/categories/isb9082
+	curl -X ' DELETE' /api/v1/users/isb9082
              -H 'content-type: application/json' \
              -H 'X-Api-Version: {version}'
 ```
