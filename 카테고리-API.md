@@ -27,9 +27,9 @@ update_date | 수정일
 
 ### - Request Example
 ``` 
-	curl -X POST
-    'GET'  
-	-D 
+	curl -X 'GET' /api/v1/admin/categories/ 
+             -H 'content-type: application/json' \
+             -H 'X-Api-Version: {version}'
 
 ```
 
@@ -71,47 +71,122 @@ update_date | 수정일
 
 ## - 카테고리 전체 갯수
 ### Definition
-
+``` GET /api/v1/admin/categories/count ```
 ### - Request Example
+``` 
+	curl -X 'GET' /api/v1/admin/categories/count 
+             -H 'content-type: application/json' \
+             -H 'X-Api-Version: {version}'
 
+```
 ### - Response Example
+```  
+{
+    "data": {
+             "count" : 3
+            }
+}
+```
+
 ## - 해당 카테고리 조회
 ### Definition
-
+``` GET /api/v1/admin/categories/{category_no} ``` 
 ### - Request Example
+``` 
+	curl -X 'GET' /api/v1/admin/categories/1
+             -H 'content-type: application/json' \
+             -H 'X-Api-Version: {version}'
 
+```
 ### - Response Example
+```  
+{
+	"data": {
+	    "category_no" : 1,
+	    "category_depth" : 0,
+	    "parent_category_no" : 0,
+	    "category_name" : "미분류",
+	    "full_category_name" : "미분류3",
+	    "full_category_no" : "0",
+	    "root_category_no" : 0,
+	    "display_order" : 1,
+	    "reg_id" : "soobin",
+	    "reg_date" : "2019-08-01",
+	    "update_id" : "soobin",
+	    "update_date" : "2019-08-01"
+	  }
+}
+```
 ## - 카테고리 등록
 ### Definition
-
+``` POST/api/v1/admin/categories/```
 ### - Request Example
-
+``` 
+	curl -X ' POST' /api/v1/admin/categories/
+             -H 'content-type: application/json' \
+             -H 'X-Api-Version: {version}'
+             -D {'category_depth' : 0
+                 'parent_category_no' : 0
+                 'category_name' : "미분류"
+                 'full_category_name' : "미분류"
+                 'full_category_no' : "0"
+                 'root_category_no' : 0 
+                 'reg_id' : soobin
+                 'update_id' : soobin
+                }
+```
 ### - Response Example
+```
+ {
+	"result" : "success",
+        "message" : null,
+        "data" : "success"
+}
+```
 ## - 해당 카테고리 삭제
 ### Definition
-
+``` DELETE/api/v1/admin/categories/{category_no} ``` 
 ### - Request Example
-```  curl -X POST
-	-H 
-	-d {
-    "category_no" : 0,
-    "category_depth" : 0,
-    "parent_category_no" : 0,
-    "category_name" : "미분류",
-    "full_category_name" : "미분류",
-    "full_category_no" : "0",
-    "root_category_no" : 0,
-    "display_order" : 0,
-    "reg_id" : "soobin",
-    "reg_date" : null,
-    "update_id" : "soobin",
-    "update_date" : null
-  }
-  ```
+``` 
+	curl -X ' DELETE' /api/v1/admin/categories/1
+             -H 'content-type: application/json' \
+             -H 'X-Api-Version: {version}'
+```
 ### - Response Example
+```
+ {
+	"result" : "success",
+        "message" : null,
+        "data" : "success"
+}
+```
 ## - 해당 카테고리 수정
 ### Definition
-
+``` PUT/api/v1/admin/categories/{category_no} ``` 
 ### - Request Example
+``` 
+	curl -X ' PUT' /api/v1/admin/categories/1
+             -H 'content-type: application/json' \
+             -H 'X-Api-Version: {version}'
+             -D {'category_depth' : 0
+                 'parent_category_no' : 0
+                 'category_name' : "미분류"
+                 'full_category_name' : "미분류"
+                 'full_category_no' : "0"
+                 'root_category_no' : 0 
+                 'reg_id' : soobin
+                 'update_id' : soobin
+                }
 
+```
 ### - Response Example
+```
+ {
+	"result" : "success",
+        "message" : null,
+        "data" : "success"
+}
+```
+
+# Front API
+## EndPoints
