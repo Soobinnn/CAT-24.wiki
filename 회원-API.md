@@ -2,7 +2,7 @@
 #### 회원의 회원등록, 아이디 중복체크, 로그인 기능
 
 
-## Categories Properties
+## Users Properties
 Attribute | Description
 ---------- | ----------
 member_no | 회원번호
