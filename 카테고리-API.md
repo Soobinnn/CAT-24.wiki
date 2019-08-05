@@ -19,7 +19,7 @@ update_date | 수정일
 
 # Admin API
 ## EndPoints
-
+![](https://github.com/Soobinnn/CAT-24/blob/master/doc/Img/CATEGORY_ADMIN.PNG)
 
 ## - 카테고리 전체 목록
 ### Definition
@@ -190,7 +190,7 @@ update_date | 수정일
 
 # Front API
 ## EndPoints
-
+![](https://github.com/Soobinnn/CAT-24/blob/master/doc/Img/CATEGORY_FRONT.PNG)
 ## - 카테고리 전체 목록
 ### Definition
 ``` GET /api/v1/categories/ ```
