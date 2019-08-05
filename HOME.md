@@ -2,8 +2,8 @@
 
 
 ### 1.시나리오
-[사용자 시나리오](https://github.com/Soobinnn/CAT-24/wiki/1.-%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4#1-%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4)
-[관리자 시나리오](https://github.com/Soobinnn/CAT-24/wiki/1.-%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4#%EA%B4%80%EB%A6%AC%EC%9E%90-%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4) 
+[[사용자 시나리오]](https://github.com/Soobinnn/CAT-24/wiki/1.-%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4#1-%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4)
+[[관리자 시나리오]](https://github.com/Soobinnn/CAT-24/wiki/1.-%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4#%EA%B4%80%EB%A6%AC%EC%9E%90-%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4) 
 ### 2.DB설계
 [DB설계](https://github.com/Soobinnn/CAT-24/wiki/2.-DB%EC%84%A4%EA%B3%84)
 ### 3.개발 보고서
