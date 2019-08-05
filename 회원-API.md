@@ -27,7 +27,7 @@ update_date | 수정일
 
 # Admin API
 ## EndPoints
-
+![](https://github.com/Soobinnn/CAT-24/blob/master/doc/Img/USER.PNG)
 
 ## - 회원가입
 ### Definition
