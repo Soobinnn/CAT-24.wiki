@@ -24,7 +24,7 @@ category_no | 카테고리 분류
 
 # Admin API
 ## EndPoints
-
+![](https://github.com/Soobinnn/CAT-24/blob/master/doc/Img/PRODUCT.PNG)
 
 ## - 상품 전체 목록
 ### Definition
